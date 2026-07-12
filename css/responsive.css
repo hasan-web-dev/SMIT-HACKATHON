@@ -1,0 +1,270 @@
+/* ===========================
+   Large Laptops (1200px)
+=========================== */
+
+@media (max-width:1200px){
+
+.main{
+    padding:25px;
+}
+
+.cards{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.search-box input{
+    width:180px;
+}
+
+}
+
+/* ===========================
+   Tablets (992px)
+=========================== */
+
+@media (max-width:992px){
+
+.container{
+    flex-direction:column;
+}
+
+.sidebar{
+    width:100%;
+    min-height:auto;
+    position:relative;
+    padding:20px;
+}
+
+.sidebar ul{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.sidebar li{
+    margin-bottom:0;
+    flex:1 1 180px;
+    justify-content:center;
+}
+
+.main{
+    padding:20px;
+}
+
+.topbar{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:20px;
+}
+
+.right{
+    width:100%;
+    flex-wrap:wrap;
+}
+
+.search-box{
+    flex:1;
+    width:100%;
+}
+
+.search-box input{
+    width:100%;
+}
+
+.profile{
+    width:100%;
+}
+
+.cards{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.table-section{
+    overflow-x:auto;
+}
+
+table{
+    min-width:700px;
+}
+
+}
+
+/* ===========================
+   Mobile (768px)
+=========================== */
+
+@media (max-width:768px){
+
+.logo{
+    justify-content:center;
+}
+
+.left h1{
+    font-size:26px;
+}
+
+.topbar h1{
+    font-size:28px;
+}
+
+.right{
+    flex-direction:column;
+    align-items:stretch;
+}
+
+.search-box{
+    width:100%;
+}
+
+.search-box input{
+    width:100%;
+}
+
+.notification{
+    width:100%;
+    height:50px;
+    border-radius:10px;
+}
+
+.profile{
+    width:100%;
+}
+
+.cards{
+    grid-template-columns:1fr;
+}
+
+.card{
+    padding:22px;
+}
+
+.card h2{
+    font-size:32px;
+}
+
+.table-section{
+    padding:15px;
+}
+
+}
+
+@media(max-width:992px){
+
+.menu-btn{
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+}
+
+.sidebar{
+
+position:fixed;
+
+left:-280px;
+
+top:0;
+
+width:270px;
+
+height:100vh;
+
+z-index:1000;
+
+transition:.35s;
+
+}
+
+.sidebar.active{
+
+left:0;
+
+}
+
+.main{
+
+width:100%;
+
+padding:20px;
+
+}
+
+.topbar{
+
+gap:15px;
+
+flex-wrap:wrap;
+
+}
+
+}
+
+/* ===========================
+   Small Mobile (480px)
+=========================== */
+
+@media (max-width:480px){
+
+.main{
+    padding:15px;
+}
+
+.logo h2{
+    font-size:22px;
+}
+
+.topbar h1{
+    font-size:24px;
+}
+
+.left p{
+    font-size:14px;
+}
+
+.search-box{
+    padding:10px 15px;
+}
+
+.search-box input{
+    font-size:14px;
+}
+
+.profile{
+    padding:12px;
+}
+
+.profile img{
+    width:42px;
+    height:42px;
+}
+
+.profile h4{
+    font-size:15px;
+}
+
+.profile span{
+    font-size:12px;
+}
+
+.card{
+    padding:18px;
+}
+
+.card h2{
+    font-size:28px;
+}
+
+.card h3{
+    font-size:15px;
+}
+
+th,
+td{
+    padding:12px;
+    font-size:14px;
+}
+
+}

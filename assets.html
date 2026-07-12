@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Assets</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+
+                <h2>MaintainIQ</h2>
+
+            </div>
+
+            <ul>
+
+                <li onclick="location.href='index.html'">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Dashboard
+
+                </li>
+
+                <li class="active" onclick="location.href='assets.html'">
+
+                    <i class="fa-solid fa-box"></i>
+
+                    Assets
+
+                </li>
+
+                <li onclick="location.href='issues.html'">
+
+                    <i class="fa-solid fa-circle-exclamation"></i>
+
+                    Issues
+
+                </li>
+
+                <li onclick="logout()">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    Logout
+
+                </li>
+
+            </ul>
+
+        </aside>
+
+        <main class="main">
+
+            <div class="page-header">
+
+                <h1>Assets</h1>
+
+                <button id="openModal">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                    Add Asset
+
+                </button>
+
+            </div>
+
+            <div class="toolbar">
+
+                <input type="text" id="searchInput" placeholder="Search Asset...">
+
+                <select id="statusFilter">
+
+                    <option value="All">All Status</option>
+
+                    <option>Operational</option>
+
+                    <option>Issue Reported</option>
+
+                    <option>Under Maintenance</option>
+
+                </select>
+
+            </div>
+
+            <div class="table-section">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Code</th>
+
+                            <th>Name</th>
+
+                            <th>Category</th>
+
+                            <th>Location</th>
+
+                            <th>Status</th>
+
+                            <th>Actions</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="assetsTable"></tbody>
+
+                </table>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <!-- Modal -->
+
+    <div class="modal" id="assetModal">
+
+        <div class="modal-content">
+
+            <form id="assetForm">
+
+                <h2>Add New Asset</h2>
+
+                <input type="text" id="assetCode" placeholder="Asset Code" required>
+
+                <input type="text" id="assetName" placeholder="Asset Name" required>
+
+                <input type="text" id="assetCategory" placeholder="Category" required>
+
+                <input type="text" id="assetLocation" placeholder="Location" required>
+
+                <select id="assetStatus">
+
+                    <option value="Operational">Operational</option>
+
+                    <option value="Issue Reported">Issue Reported</option>
+
+                    <option value="Under Maintenance">Under Maintenance</option>
+
+                </select>
+
+                <button type="submit">
+
+                    Save Asset
+
+                </button>
+
+            </form>
+
+            <!-- Form will be added in next step -->
+
+        </div>
+
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/assets.js"></script>
+    <script src="js/protect.js"></script>
+
+</body>
+
+</html>

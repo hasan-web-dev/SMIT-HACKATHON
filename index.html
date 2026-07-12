@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MaintainIQ Dashboard</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+
+                <h2>MaintainIQ</h2>
+
+            </div>
+
+            <ul>
+
+                <li class="active" onclick="location.href='index.html'">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Dashboard
+
+                </li>
+
+                <li onclick="location.href='assets.html'">
+
+                    <i class="fa-solid fa-box"></i>
+
+                    Assets
+
+                </li>
+
+                <li onclick="location.href='issues.html'">
+
+                    <i class="fa-solid fa-circle-exclamation"></i>
+
+                    Issues
+
+                </li>
+
+                <li onclick="logout()">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    Logout
+
+                </li>
+
+            </ul>
+
+        </aside>
+
+        <!-- Main -->
+
+        <main class="main">
+
+            <header class="topbar">
+
+                <button class="menu-btn" id="menuBtn">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div class="left">
+
+                    <h1>Dashboard</h1>
+
+                    <p>Welcome back, Admin 👋</p>
+
+                </div>
+
+                <div class="right">
+
+                    <div class="search-box">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                        <input type="text" placeholder="Search Assets...">
+
+                    </div>
+
+                    <button class="notification">
+
+                        <i class="fa-solid fa-bell"></i>
+
+                    </button>
+
+                    <div class="profile">
+
+                        <i class="fa-solid fa-user"></i>
+
+                        <div>
+
+                            <h4>Admin</h4>
+
+                            <span id="userName">Facility Manager</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+            <!-- Cards -->
+
+            <section class="cards">
+
+                <div class="card">
+
+                    <h3>Total Assets</h3>
+
+                    <h2 id="totalAssets">0</h2>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Operational</h3>
+
+                    <h2 id="operationalAssets">0</h2>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Issues</h3>
+
+                    <h2 id="reportedIssues">0</h2>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Maintenance</h3>
+
+                    <h2 id="maintenanceAssets">0</h2>
+
+                </div>
+
+            </section>
+
+            <!-- Recent Assets -->
+
+            <section class="table-section">
+
+                <h2>Recent Assets</h2>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Code</th>
+
+                            <th>Name</th>
+
+                            <th>Status</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="assetTable">
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+        </main>
+
+        <div class="overlay" id="overlay"></div>
+
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/protect.js"></script>
+    <script src="js/user.js"></script>
+
+</body>
+
+</html>
